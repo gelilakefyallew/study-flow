@@ -109,3 +109,36 @@ nav li:hover{
 .hidden {
   display: none;
 }
+html {
+    scroll-behavior: smooth;
+}
+.task-list {
+    width: 80%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(32, 4, 37, 0.8);
+    border: 1px solid #7135a0;
+    border-radius: 12px;
+}
+.task-list h2 {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+.empty-message {
+    color: #c5b5d1;
+    background-color: rgb(45, 12, 58);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 16px;
+}
+.navLink.active {
+    color: #c084fc;
+    font-weight: bold;
+}

@@ -21,9 +21,10 @@ button.addEventListener('click', () => {
     }, 1500);
 });
 
-anchor.addEventListener('click', (e) => {
+anchor.addEventListener('click', () => {
     dot.classList.add('hidden');
     localStorage.setItem('hasNewTask', 'false');
+    anchor.classList.add('active');
     
     // Add your page-switching logic here to show the task view
 });
@@ -31,5 +32,15 @@ anchor.addEventListener('click', (e) => {
 window.addEventListener('DOMContentLoaded', () => {
     if (localStorage.getItem('hasNewTask') === 'true') {
         dot.classList.remove('hidden');
+    }
+    const taskList = document.querySelector('#taskList');
+
+    if (taskList && taskList.children.length === 0) {
+        const message = document.createElement('li');
+
+        message.classList.add('empty-message');
+        message.textContent = 'No tasks available yet. Your tasks will appear here.';
+
+        taskList.appendChild(message);
     }
 });
