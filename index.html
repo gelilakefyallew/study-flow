@@ -29,16 +29,30 @@
         <h1>Good <span> Evening </span>,</h1>
         <h1>Ready to make today count?</h1>
         <div class="adding">
-          <input
-            type="text"
-            name="tasks"
-            id="tasks"
-            placeholder="write your tasks here..."
-            class="input"
-          />
-          <button class="btn1">Add</button>
-        </div>
-      </div>
+
+    <input
+        type="text"
+        name="tasks"
+        id="tasks"
+        placeholder="write your tasks here..."
+        class="input"
+    />
+
+    <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+    </select>
+
+    <button class="btn1" id="addTask">Add</button>
+
+</div>
+
+<!-- Added task list -->
+<div id="taskList">
+    <!-- JavaScript will display tasks here -->
+</div>
+    
     </div>
     <div id="progress">
       <div class="completed">
