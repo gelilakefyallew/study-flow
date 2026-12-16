@@ -33,3 +33,4 @@ window.addEventListener('DOMContentLoaded', () => {
         dot.classList.remove('hidden');
     }
 });
+
