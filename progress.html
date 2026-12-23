@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Flow | Progress</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="progress.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h2 class="logo">Study <span>Flow</span></h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="progress.html" class="active">Progress</a>
+            <a href="#">My Tasks</a>
+            <a href="#">Profile</a>
+            <a href="#">Settings</a>
+        </nav>
+
+    </aside>
+
+
+    <main class="main-content">
+     <header class="top-header">
+
+    <div class="header-right">
+        <span id="currentDate"></span>
+
+        <div class="user-profile">
+            <span>A</span>
+        </div>
+    </div>
+
+</header>
+        <header class="page-header">
+            <div>
+                <h1>My <span>Progress</span></h1>
+                <p>Track your learning journey and celebrate your achievements.</p>
+            </div>
+        </header>
+
+
+        <!-- Statistics -->
+
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Study Hours</h3>
+                <h2 id="studyHours">0h</h2>
+                <p>Your total focused study time</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Tasks Completed</h3>
+                <h2 id="completedTasks">0</h2>
+                <p>Tasks you've accomplished</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Study Streak</h3>
+                <h2 id="studyStreak">0 Days 🔥</h2>
+                <p>Keep your consistency going</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Weekly Progress</h3>
+                <h2 id="weeklyProgress">0%</h2>
+                <p>Your weekly study goal</p>
+            </div>
+
+        </section>
+
+
+        <!-- Weekly Activity -->
+
+        <section class="progress-section">
+
+            <h2>Weekly Activity</h2>
+            <p>Your study hours throughout the week.</p>
+
+            <div class="weekly-chart" id="weeklyChart"></div>
+
+        </section>
+
+
+        <!-- Study Goals -->
+
+        <section class="progress-section">
+
+            <h2>Study Goals</h2>
+            <p>Keep moving towards your academic goals.</p>
+
+            <div class="goal">
+
+                <div class="goal-info">
+                    <span>Daily Study Goal</span>
+                    <span id="dailyPercent">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="dailyBar"></div>
+                </div>
+
+            </div>
+
+
+            <div class="goal">
+
+                <div class="goal-info">
+                    <span>Weekly Study Goal</span>
+                    <span id="weeklyPercent">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="weeklyBar"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent Activity -->
+
+        <section class="progress-section">
+
+            <h2>Recent Activity</h2>
+
+            <div id="recentActivity">
+                <p>No study activity recorded yet.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="progress.js"></script>
+
+</body>
+</html>
