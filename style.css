@@ -109,6 +109,7 @@ nav li:hover{
 .hidden {
   display: none;
 }
+
 html {
     scroll-behavior: smooth;
 }

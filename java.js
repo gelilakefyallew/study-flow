@@ -113,6 +113,7 @@ input.addEventListener('keydown', (event) => {
     }
 });
 
+
 if (anchor) {
     anchor.addEventListener('click', () => {
         if (dot) {
