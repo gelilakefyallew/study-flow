@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Study Flow</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">      
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -12,16 +13,30 @@
         <h2>Study <span>Flow</span></h2>
         <nav class="nav-bar">
           <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="">Progress</a></li>
+            <li><a href="#home">
+              <i class="fa-regular fa-house"></i>
+              Home</a></li>
+            
+
+            <li><a href="#progress"><i class="fa-solid fa-bars-progress"></i>
+              Progress</a></li>
+            
             <li>
-              <a href="" class="navLink"
-                >My Tasks
-                <span class="dot hidden"></span>
-              </a>
-            </li>
-            <li><a href="#profile">Profile</a></li>
-            <li><a href="">Settings</a></li>
+
+              <a href="#myTasks"><i class="fa-regular fa-clipboard"></i>
+                My Tasks <span class="dot hidden"></span></a></li>
+         <li>
+    <a href="#profile" class="navLink">
+        Profile
+    </a>
+</li>
+      
+
+            
+            <li><a href="#settings"><i class="fa-solid fa-gear"></i>
+              Settings</a></li>
+            
+
           </ul>
         </nav>
       </aside>
@@ -39,6 +54,11 @@
           />
           <button class="btn1">Add</button>
         </div>
+<section class="task-list" id="myTasks">
+  <h2>My Tasks</h2>
+  <ul id="taskList">
+  </ul>
+</section>
       </div>
     </div>
     <div id="progress">
